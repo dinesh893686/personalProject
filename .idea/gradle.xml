@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/Lamicons/api-gateway" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/Lamicons/api-gateway" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/Lamicons/login" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/Lamicons/login" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/Lamicons/service-discovery" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/Lamicons/service-discovery" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/Lamicons/test-execution-service" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/Lamicons/test-execution-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/TestMicroservice" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/TestMicroservice" />
+            <option value="$PROJECT_DIR$/TestMicroservice/notification-service" />
+            <option value="$PROJECT_DIR$/TestMicroservice/question-service" />
+            <option value="$PROJECT_DIR$/TestMicroservice/test-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
